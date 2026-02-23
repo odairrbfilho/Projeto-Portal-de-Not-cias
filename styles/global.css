@@ -38,7 +38,7 @@ body{
     background-color: var(--brand-color-dark);
     padding: 4px 8px;
 
-    font: 500 14px/1.2 var(--font-family);
+    font: 500 10px/1.2 var(--font-family);
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: var(--text-color-primary);
@@ -46,7 +46,7 @@ body{
 
     border-radius: 4px;
 }
-
+ 
 img{
     max-width: 100%;
 }
