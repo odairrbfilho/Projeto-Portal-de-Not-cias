@@ -33,6 +33,10 @@ body{
     margin-inline: auto;
 }
 
+img{
+    max-width: 100%;
+}
+
 a{
     text-decoration: none;
     color: inherit;
@@ -45,3 +49,8 @@ a:hover{
 h1, h2, h3{
     font: inherit;
 }
+
+main{
+    margin-top: 40px;
+}
+
