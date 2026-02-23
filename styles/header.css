@@ -1,0 +1,27 @@
+#primary{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-block: 26px;
+}
+
+header div{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#secondary ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 14px;
+
+    list-style: none;
+    border-top: 1px solid var(--stroke-color);
+    border-bottom: 1px solid var(--stroke-color);
+}
+
